@@ -1,0 +1,337 @@
+<!DOCTYPE html>, 
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f9;
+    }
+
+    header {
+        background-color: #003366
+        color: white;
+        padding: 15px;
+        text-align: center;
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    nav ul li {
+        display: inline-block;
+        margin: 10px;
+    }
+
+    nav ul li a {
+        color: blue;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav ul li a:hover {
+        color: #fca311;
+    }
+
+    section {
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    section h2 {
+        color: #14213d;
+    }
+      .hero {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #eaf2ff;
+}
+
+.hero h1 {
+    font-size: 32px;
+    color: #003366;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #003366;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #fca311;
+      }
+      .about {
+    background-color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 15px auto;
+    line-height: 1.8;
+    font-size: 17px;
+      }
+      .skills {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #eaf2ff;
+}
+
+.skill-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.skill-card h3 {
+    color: #003366;
+      }
+      .projects {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #eaf2ff;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      }
+      .contact {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #eaf2ff;
+}
+
+form {
+    max-width: 450px;
+    margin: auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+form button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+      }
+      .skills {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+    
+    
+    /* Responsive design */
+
+@media screen and (max-width: 768px) {
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .skills,
+    .projects {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+}
+  </style>
+  </head>
+  <body
+  <header>
+    <h1>Solomon Joseph</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+  
+  <section id="home" class="hero"><h1>Hello, I'm Solomon Joseph</h1>
+
+<h2>Frontend Developer</h2>
+
+<p>
+    I build responsive and accessible websites
+    using HTML, CSS and JavaScript.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+  </section>
+  
+       <section id="about" class="about"><h2>About Me</h2>
+
+<p>
+    My name is Solomon Joseph.
+    I am an HND graduate in Computer Science.
+    I am passionate about technology,
+    software development and web design.
+</p>
+
+<p>
+    I enjoy learning new technologies
+    and developing responsive and accessible websites.
+</p>
+
+       </section> 
+
+    <section id="skills" class="skills"><h2>My Technical Skills</h2>
+
+<div class="skill-container">
+
+    <div class="skill-card">
+        <h3>HTML</h3>
+        <p>Building website structures.</p>
+    </div>
+
+    <div class="skill-card">
+        <h3>CSS</h3>
+        <p>Designing beautiful websites.</p>
+    </div>
+
+    <div class="skill-card">
+        <h3>JavaScript</h3>
+        <p>Making websites interactive.</p>
+    </div>
+
+</div>
+
+</section>
+
+    <section id="projects" class="projects"><h2>My Projects</h2>
+
+<div class="project-container">
+
+    <div class="project-card">
+        <h3>Personal Portfolio</h3>
+        <p>A responsive website introducing my skills and experience.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>School Website</h3>
+        <p>A website designed to provide information about a school.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>Business Website</h3>
+        <p>A website for presenting business products and services.</p>
+    </div>
+
+</div>
+
+    </section>
+
+    <section id="contact" class="contact"><h2>Contact Me</h2>
+
+<p>Have a project or opportunity? Feel free to contact me.</p>
+
+<form action=" https://myformconnect.io/f/0c6ff407-bf2b-472b-a0b2-55dff778b024" method="post">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" placeholder="Enter your email" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" placeholder="Write your message" required></textarea>
+
+    <button type="submit">Send Message</button>
+</form>
+
+    </section>script
+
+
+  
+</main>
+  <script>
+    alert("Welcome to my professional website!");
+</script>
+    <script>
+document.getElementById("contactBtn").addEventListener("click", function() {
+    alert("Thank you for visiting my portfolio!")
+
+    });
+
+});
+
+</>
+  </body>
+</html>
